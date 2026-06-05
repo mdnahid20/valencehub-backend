@@ -50,8 +50,8 @@ namespace ValenceHub.Persistence.Read.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
-                    b.Property<int>("Action")
-                        .HasColumnType("int");
+                    b.Property<short>("Action")
+                        .HasColumnType("smallint");
 
                     b.Property<Guid>("ActionBy")
                         .HasColumnType("uniqueidentifier");
@@ -92,6 +92,9 @@ namespace ValenceHub.Persistence.Read.Migrations
 
                     b.Property<Guid>("EventId")
                         .HasColumnType("uniqueidentifier");
+
+                    b.Property<bool>("IsVerified")
+                        .HasColumnType("bit");
 
                     b.Property<string>("PhoneNumber")
                         .HasMaxLength(30)

@@ -1,0 +1,24 @@
+# --- Environment ---
+.env
+
+# --- .NET / C# ---
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+.vs/
+.vscode/
+*.vspscc
+*.dll
+*.exe
+*.pdb
+*.log
+Logs/
+.tmp/
+.tmp_build/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+.idea/
